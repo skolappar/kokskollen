@@ -77,8 +77,8 @@ button{font:inherit;color:inherit}
   display:flex;align-items:center;justify-content:center;padding:24px;
 }
 .start-inner,.slut-inner{max-width:620px;text-align:center}
-.kotten-ram{width:132px;height:132px;margin:0 auto 6px}
-.kotten-ram svg{width:100%;height:100%;display:block}
+.kotten-ram{width:88px;height:88px;margin:0 auto 6px}
+.kotten-ram svg, .kotten-ram img{width:100%;height:100%;display:block}
 .start h1{margin:0 0 10px;font-size:clamp(32px,4.4vw,46px);color:var(--mork)}
 .ingress{margin:0 auto 22px;font-size:clamp(17px,1.9vw,21px);line-height:1.45;max-width:520px}
 .spela-knapp{
@@ -116,3 +116,6 @@ button{font:inherit;color:inherit}
 @media (prefers-reduced-motion:reduce){
   *{animation:none !important;transition:none !important}
 }
+
+/* official Kotten images */
+.kotten-img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
