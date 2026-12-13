@@ -41,6 +41,7 @@
   const hand = (x, y, rot, f) => `<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="-16" y="-4" width="32" height="44" rx="14" fill="${f || "#f2c9a8"}" stroke="#d9a983" stroke-width="2"/><rect x="-14" y="-22" width="9" height="24" rx="4.5" fill="${f || "#f2c9a8"}" stroke="#d9a983" stroke-width="2"/><rect x="-2" y="-26" width="9" height="28" rx="4.5" fill="${f || "#f2c9a8"}" stroke="#d9a983" stroke-width="2"/><rect x="10" y="-20" width="9" height="22" rx="4.5" fill="${f || "#f2c9a8"}" stroke="#d9a983" stroke-width="2"/></g>`;
   const bubbla = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#ffffff" stroke="#a9c6d0" stroke-width="2"/>`;
 
+  /* The scenes never show the number the question asks for: the badges say "?". */
   const SCENER = {
     handfat: () => `${PAPER}${BÄNK}
       <rect x="118" y="188" width="164" height="52" rx="12" fill="#dbe7ea" stroke="#9db3b8" stroke-width="3"/>
@@ -84,7 +85,7 @@
       <circle cx="200" cy="128" r="6" fill="#3b2f22"/>
       <path d="M200 128 L200 84" stroke="#3b2f22" stroke-width="6" stroke-linecap="round"/>
       <path d="M200 128 L232 146" stroke="#c0563b" stroke-width="6" stroke-linecap="round"/>
-      <text x="200" y="214" font-size="30" text-anchor="middle" fill="#1f5a40" font-weight="800">20 sek</text>
+      <text x="200" y="214" font-size="30" text-anchor="middle" fill="#1f5a40" font-weight="800">? sek</text>
       ${hand(112, 178, -8)}${bubbla(96, 156, 8)}${bubbla(124, 148, 6)}`,
 
     kylskap: () => `${PAPER}
@@ -96,7 +97,7 @@
       <rect x="118" y="186" width="106" height="10" rx="4" fill="#cfe0d8"/>
       <rect x="126" y="146" width="26" height="34" rx="6" fill="#8fbfa4"/><rect x="160" y="150" width="22" height="30" rx="6" fill="#e8b53a"/><rect x="190" y="146" width="26" height="34" rx="6" fill="#e07a5f"/>
       <circle cx="286" cy="164" r="52" fill="#fffdf7" stroke="#4f7d63" stroke-width="5"/>
-      <text x="286" y="176" font-size="34" text-anchor="middle" fill="#1f5a40" font-weight="800">4°</text>
+      <text x="286" y="176" font-size="34" text-anchor="middle" fill="#1f5a40" font-weight="800">?</text>
       <text x="286" y="200" font-size="14" text-anchor="middle" fill="#6d6455">kylskåp</text>`,
 
     frys: () => `${PAPER}
@@ -107,7 +108,7 @@
         <path d="M212 170 v34 M199 178 l26 18 M225 178 l-26 18"/>
       </g>
       <circle cx="286" cy="164" r="52" fill="#fffdf7" stroke="#2f7d8f" stroke-width="5"/>
-      <text x="286" y="174" font-size="26" text-anchor="middle" fill="#1d5f70" font-weight="800">−18°</text>
+      <text x="286" y="174" font-size="26" text-anchor="middle" fill="#1d5f70" font-weight="800">?</text>
       <text x="286" y="198" font-size="14" text-anchor="middle" fill="#6d6455">frys</text>`,
 
     kylhyllor: () => `${PAPER}
@@ -117,10 +118,10 @@
       <rect x="80" y="224" width="240" height="9" rx="4" fill="#cfe0d8"/>
       <rect x="96" y="56" width="30" height="38" rx="6" fill="#e8b53a"/><rect x="136" y="60" width="26" height="34" rx="6" fill="#8fbfa4"/><circle cx="190" cy="76" r="18" fill="#e07a5f"/>
       <rect x="100" y="122" width="26" height="36" rx="6" fill="#8fbfa4"/><rect x="136" y="126" width="30" height="32" rx="6" fill="#c7dbe0"/>
-      <rect x="92" y="190" width="86" height="32" rx="8" fill="#e7a9a0" stroke="#c98077" stroke-width="3"/>
-      <text x="135" y="212" font-size="13" text-anchor="middle" fill="#8a4a42" font-weight="700">kyckling</text>
-      <path d="M238 196 v26" stroke="#c0563b" stroke-width="5" stroke-linecap="round"/><path d="M238 222 l-9 -12 M238 222 l9 -12" stroke="#c0563b" stroke-width="5" stroke-linecap="round"/>
-      <text x="300" y="214" font-size="14" fill="#6d6455">längst ner</text>`,
+      <rect x="100" y="188" width="30" height="34" rx="6" fill="#c7dbe0"/>
+      <g transform="rotate(-8 300 26)"><rect x="252" y="6" width="96" height="36" rx="8" fill="#e7a9a0" stroke="#c98077" stroke-width="3"/>
+      <text x="290" y="30" font-size="13" text-anchor="middle" fill="#8a4a42" font-weight="700">kyckling</text>
+      <text x="334" y="33" font-size="22" text-anchor="middle" fill="#8a4a42" font-weight="800">?</text></g>`,
 
     tina: () => `${PAPER}${BÄNK}
       <rect x="40" y="70" width="140" height="160" rx="12" fill="#f3f7f5" stroke="#9db3b8" stroke-width="4"/>
@@ -147,7 +148,7 @@
       <ellipse cx="150" cy="186" rx="52" ry="16" fill="#e7a9a0" stroke="#c98077" stroke-width="3"/>
       <path d="M270 60 v120" stroke="#9db3b8" stroke-width="12" stroke-linecap="round"/>
       <circle cx="270" cy="60" r="30" fill="#fffdf7" stroke="#4f7d63" stroke-width="5"/>
-      <text x="270" y="68" font-size="19" text-anchor="middle" fill="#1f5a40" font-weight="800">70°</text>
+      <text x="270" y="68" font-size="19" text-anchor="middle" fill="#1f5a40" font-weight="800">?</text>
       <path d="M270 180 l-10 18 h20z" fill="#9db3b8"/>
       <text x="270" y="248" font-size="14" text-anchor="middle" fill="#6d6455">inuti köttet</text>`,
 
@@ -158,7 +159,7 @@
       <ellipse cx="171" cy="96" rx="53" ry="10" fill="#b9c4c1"/>
       <g stroke="#c9c2b4" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M148 84 q-10 -12 0 -24 q10 -12 0 -24"/><path d="M194 84 q-10 -12 0 -24 q10 -12 0 -24"/></g>
       <circle cx="300" cy="150" r="50" fill="#fffdf7" stroke="#c0563b" stroke-width="5"/>
-      <text x="300" y="160" font-size="27" text-anchor="middle" fill="#a8432c" font-weight="800">60°</text>
+      <text x="300" y="160" font-size="27" text-anchor="middle" fill="#a8432c" font-weight="800">?</text>
       <text x="300" y="184" font-size="13" text-anchor="middle" fill="#6d6455">minst</text>`,
 
     kallhall: () => `${PAPER}${BÄNK}
@@ -166,7 +167,7 @@
       <rect x="88" y="168" width="34" height="46" rx="6" fill="#8fbfa4"/><rect x="130" y="172" width="28" height="42" rx="6" fill="#e8b53a"/><ellipse cx="196" cy="196" rx="26" ry="20" fill="#e07a5f"/>
       <g stroke="#8fc3d6" stroke-width="4" stroke-linecap="round"><path d="M80 136 h44 M100 124 v24"/><path d="M160 132 h40 M178 120 v24"/></g>
       <circle cx="304" cy="164" r="50" fill="#fffdf7" stroke="#2f7d8f" stroke-width="5"/>
-      <text x="304" y="174" font-size="27" text-anchor="middle" fill="#1d5f70" font-weight="800">8°</text>
+      <text x="304" y="174" font-size="27" text-anchor="middle" fill="#1d5f70" font-weight="800">?</text>
       <text x="304" y="198" font-size="13" text-anchor="middle" fill="#6d6455">högst</text>`,
 
     termometerZon: () => `${PAPER}
@@ -175,8 +176,8 @@
       <rect x="164" y="118" width="16" height="80" rx="8" fill="#c0563b"/>
       <circle cx="172" cy="256" r="26" fill="#c0563b" stroke="#a8432c" stroke-width="3"/>
       <path d="M212 118 h74" stroke="#c0563b" stroke-width="3"/><path d="M212 198 h74" stroke="#c0563b" stroke-width="3"/>
-      <text x="292" y="124" font-size="17" fill="#a8432c" font-weight="700">60°</text>
-      <text x="292" y="204" font-size="17" fill="#a8432c" font-weight="700">8°</text>
+      <text x="292" y="124" font-size="17" fill="#a8432c" font-weight="700">?</text>
+      <text x="292" y="204" font-size="17" fill="#a8432c" font-weight="700">?</text>
       <text x="292" y="166" font-size="15" fill="#6d6455">bakterierna</text>
       <text x="292" y="184" font-size="15" fill="#6d6455">trivs bäst</text>`,
 
@@ -219,8 +220,16 @@
     el.forklaring.hidden = true; el.forklaring.textContent = "";
     el.nasta.hidden = true;
     el.svar.innerHTML = "";
-    u.alt.forEach((text, i) => {
+    /* the right answer is first in the data – shuffle the buttons so it is not always on top */
+    const ordning = u.alt.map((_, i) => i);
+    for (let k = ordning.length - 1; k > 0; k--) {
+      const j = Math.floor(Math.random() * (k + 1));
+      const t = ordning[k]; ordning[k] = ordning[j]; ordning[j] = t;
+    }
+    ordning.forEach((i) => {
+      const text = u.alt[i];
       const b = document.createElement("button");
+      b.dataset.i = i;
       b.className = "svarskort";
       b.type = "button";
       b.textContent = text;
@@ -268,7 +277,7 @@
         säg(D.FEL1);
       } else {
         säg(D.FEL2);
-        const ratt = el.svar.children[u.ratt];
+        const ratt = el.svar.querySelector('[data-i="' + u.ratt + '"]');
         if (ratt) ratt.classList.add("puls");
       }
     }
@@ -328,11 +337,11 @@
   /* dev/testkrok */
   window.__spel = {
     S, startaNiva, visaUppgift, nasta, svara: (i) => {
-      const k = el.svar.children[i];
+      const k = el.svar.querySelector('[data-i="' + i + '"]');
       if (k) svara(i, k);
     },
     valj: (i) => {
-      const k = el.svar.children[i];
+      const k = el.svar.querySelector('[data-i="' + i + '"]');
       if (k) svara(i, k);
     },
     kotten

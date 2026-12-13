@@ -28,7 +28,7 @@ window.__ROST = {
  "Rätt! Varm mat ska hållas vid minst 60 grader. Under det blir maten snabbt en plats där bakterierna förökar sig.": "1c53a20bfd",
  "Kall mat ska hållas kall. Hur kallt?": "7f7d3a2834",
  "Rätt! Kall mat ska hålla högst 8 grader. Blir den varmare ökar risken för bakterier mycket.": "f4c485a3d5",
- "Var någonstans växer bakterierna allra snabbast?": "ca6fcd9dca",
+ "Vid vilken temperatur växer bakterierna allra snabbast?": "ca6fcd9dca",
  "Rätt! Mellan 8 och 60 grader går det snabbast för bakterierna. Därför ska maten antingen vara kallare eller varmare.": "5b0abed374",
  "Du har fått mat över. Hur svalnar du den säkrast?": "a23982e1e2",
  "Rätt! Låt maten svalna snabbt och ställ in den i kylen. Den ska bli under 8 grader inom ungefär sex timmar.": "031126069f",

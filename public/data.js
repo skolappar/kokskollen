@@ -116,7 +116,7 @@ window.KOKS = {
     },
     {
       id: "zonen", niva: 2, scen: "termometerZon",
-      fraga: "Var någonstans växer bakterierna allra snabbast?",
+      fraga: "Vid vilken temperatur växer bakterierna allra snabbast?",
       alt: ["Mellan 8 och 60 grader", "Under 0 grader", "Över 100 grader"],
       ratt: 0,
       forklaring: "Mellan 8 och 60 grader går det snabbast för bakterierna. Därför ska maten antingen vara kallare eller varmare."
